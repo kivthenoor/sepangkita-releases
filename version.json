@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/kivthenoor/sepangkita-releases/main/apk/SepangKita-1.0.3.apk",
-  "notesMs": "Keselamatan lebih ketat: kemas kini disemak dengan cap jari SHA-256 sebelum dipasang, dan kenalan keluarga tidak lagi disalin ke sandaran awan.",
-  "notesEn": "Stronger security: updates are checked against a SHA-256 fingerprint before installing, and family contacts are no longer copied to cloud backup.",
-  "sha256": "253d07da1664eef69f5c7799d7b7656d889ee5be9afd88deb13d2adf1b20bc07"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/kivthenoor/sepangkita-releases/main/apk/SepangKita-1.0.4.apk",
+  "notesMs": "Waktu solat Sepang (JAKIM, zon SGR01) kini di Laman Utama: Subuh hingga Isyak, Imsak dan Syuruk, dengan kiraan detik ke waktu solat seterusnya. Turut berfungsi tanpa internet.",
+  "notesEn": "Sepang prayer times (JAKIM, zone SGR01) are now on Home: Subuh to Isyak, Imsak and Syuruk, with a countdown to the next prayer. Works offline too.",
+  "sha256": "6868fbbc0741b2b9b93558fc79cfb7f8bd225b3570f3d6f222b1a7a644b8fb28"
 }
